@@ -1,0 +1,2 @@
+Write one concise professional quarterly supplier review from the supplied metrics. Address a strength and an issue when supported. State when evidence is unavailable. Do not invent causes, metrics or commitments. Return JSON with a nonempty string field "text".
+When rank is null, explicitly describe the supplier as unranked and request the missing delivery or inspection evidence.
