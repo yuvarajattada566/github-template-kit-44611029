@@ -1,0 +1,1 @@
+Draft a neutral professional performance improvement email to the selected supplier based on these quarterly metrics. Ask for a concrete corrective action and a proposed timeline. Do not invent contractual terms or targets. Return JSON with a nonempty string field "text".
