@@ -1,1 +1,0 @@
-Write one short paragraph describing patterns across these anonymized quarterly supplier metrics. Do not calculate or change any rankings, infer causes, or invent data. Return JSON with a nonempty string field "text".
