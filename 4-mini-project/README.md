@@ -15,6 +15,10 @@ Upload any CSV to explore its rows. For supplier scoring and AI drafts, use a CS
 
 ## Demo video
 
+
+https://github.com/user-attachments/assets/6c35a411-f1d3-454a-84e0-807fc5d403d5
+
+
 <!-- Replace the source with the GitHub user-attachment URL generated when you upload the MP4 in an issue or pull-request comment draft. A repository-relative MP4 path does not play inline in GitHub READMEs. -->
 <video src="https://github.com/user-attachments/assets/REPLACE_WITH_VIDEO_ATTACHMENT_ID" controls preload="metadata" width="100%"></video>
 
